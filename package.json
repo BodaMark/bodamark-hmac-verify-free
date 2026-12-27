@@ -1,0 +1,19 @@
+{
+  "name": "@bodamark/hmac-verify-free",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT timing-safe HMAC-SHA256 webhook verifier for Stripe & Lemon Squeezy (with 5-minute replay protection).",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
